@@ -15,7 +15,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.11-1f2937?style=flat-square&labelColor=1f2937&logo=python&logoColor=white" alt="Python 3.11">
-  <img src="https://img.shields.io/badge/Streamlit-1.61-1f2937?style=flat-square&labelColor=1f2937&logo=streamlit&logoColor=white" alt="Streamlit 1.61">
+  <img src="https://img.shields.io/badge/Streamlit-1.66-1f2937?style=flat-square&labelColor=1f2937&logo=streamlit&logoColor=white" alt="Streamlit 1.66">
   <img src="https://img.shields.io/badge/DuckDB-1f2937?style=flat-square&labelColor=1f2937&logo=duckdb&logoColor=white" alt="DuckDB">
   <img src="https://img.shields.io/badge/Google_Gemini-1f2937?style=flat-square&labelColor=1f2937&logo=googlegemini&logoColor=white" alt="Google Gemini">
   <img src="https://img.shields.io/badge/Plotly-1f2937?style=flat-square&labelColor=1f2937&logo=plotly&logoColor=white" alt="Plotly">
