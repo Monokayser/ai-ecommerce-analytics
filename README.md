@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" width="100%" alt="AI E-Commerce Analytics: ask a question in plain language, get a checked query, a chart and a report">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg"><img src=".github/assets/banner-light.svg" width="100%" alt="AI E-Commerce Analytics"></picture>
 </p>
 
 <p align="center">
@@ -14,13 +14,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3.11-1f2937?style=flat-square&logo=python&logoColor=white" alt="Python 3.11">
-  <img src="https://img.shields.io/badge/Streamlit-1.61-1f2937?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit 1.61">
-  <img src="https://img.shields.io/badge/DuckDB-1f2937?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB">
-  <img src="https://img.shields.io/badge/Google_Gemini-1f2937?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
-  <img src="https://img.shields.io/badge/Plotly-1f2937?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
-  <img src="https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square" alt="License MIT">
+  <img src="https://img.shields.io/badge/Python-3.11-1f2937?style=flat-square&labelColor=1f2937&logo=python&logoColor=white" alt="Python 3.11">
+  <img src="https://img.shields.io/badge/Streamlit-1.61-1f2937?style=flat-square&labelColor=1f2937&logo=streamlit&logoColor=white" alt="Streamlit 1.61">
+  <img src="https://img.shields.io/badge/DuckDB-1f2937?style=flat-square&labelColor=1f2937&logo=duckdb&logoColor=white" alt="DuckDB">
+  <img src="https://img.shields.io/badge/Google_Gemini-1f2937?style=flat-square&labelColor=1f2937&logo=googlegemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Plotly-1f2937?style=flat-square&labelColor=1f2937&logo=plotly&logoColor=white" alt="Plotly">
+  <img src="https://img.shields.io/badge/Docker-1f2937?style=flat-square&labelColor=1f2937&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square&labelColor=1f2937" alt="License MIT">
 </p>
 
 A production-style Streamlit capstone that turns e-commerce files into secure, filter-aware dashboards, natural-language analytics, advanced analysis, and downloadable reports. It works immediately without an API key and upgrades to real-time Gemini planning when a free Gemini API key is configured.
@@ -29,9 +29,10 @@ Current verification: 119 Python tests passing with 87.21% measured coverage, de
 
 ![AI-Powered E-Commerce Analytics dashboard with the responsive Midnight Analytics interface](docs/assets/midnight-analytics-dashboard.png)
 
-![Interactive data exploration workspace using the matched Midnight Analytics chart theme](docs/assets/midnight-exploration.png)
-
-![AI Assistant agent console showing capability presets, natural-language analytics, the validated five-stage pipeline, and verified response exports](docs/assets/ai-assistant-agent-console.png)
+<p align="center">
+  <img src="docs/assets/midnight-exploration.png" width="49%" alt="Interactive data exploration workspace using the matched Midnight Analytics chart theme">
+  <img src="docs/assets/ai-assistant-agent-console.png" width="49%" alt="AI Assistant agent console showing capability presets, natural-language analytics, the validated five-stage pipeline, and verified response exports">
+</p>
 
 ## What it does
 
