@@ -72,6 +72,13 @@ test.describe("local production interface", () => {
     await collapseSidebar.click();
     await expect(expandSidebar).toBeVisible();
     await expect.poll(async () => (await chart.boundingBox())?.width || 0).toBeGreaterThan(before!.width + 200);
+    // The sidebar slides shut, so wait until the chart stops changing before measuring it.
+    await expect.poll(async () => {
+      const first = await chart.boundingBox();
+      await page.waitForTimeout(500);
+      const second = await chart.boundingBox();
+      return first && second ? Math.abs(first.width - second.width) : Number.POSITIVE_INFINITY;
+    }).toBe(0);
     await expect.poll(async () => {
       const chartBox = await chart.boundingBox();
       const svgBox = await svg.boundingBox();
