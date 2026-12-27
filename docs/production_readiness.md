@@ -30,7 +30,6 @@ Production secrets are entered only in Streamlit Community Cloud. A configured G
 - The official/private business dataset was not used for public QA. Performance acceptance against it remains a separately measured gate.
 - WebKit automation is not branded Safari. Manual Safari and iOS Safari results must be recorded by the release owner.
 - Conversations are session-local and there is no viewer authentication or durable audit store.
-- Streamlit 1.61 emits a third-party axe issue for `aria-expanded` on its sidebar `<section>`; the test waiver matches only that exact node.
 
 ## Release procedure
 

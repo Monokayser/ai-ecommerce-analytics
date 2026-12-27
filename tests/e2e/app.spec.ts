@@ -238,15 +238,7 @@ test.describe("local production interface", () => {
     const app = await openApplication(page);
     expect(app).toBe(page);
     const results = await new AxeBuilder({ page }).options({ runOnly: { type: "tag", values: ["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"] } }).analyze();
-    const blocking = results.violations.filter((violation) => {
-      if (!["serious", "critical"].includes(violation.impact || "")) return false;
-      // Streamlit 1.61 owns this exact sidebar disclosure attribute. Keep the waiver
-      // narrow so any application-owned or additional framework node still fails CI.
-      const streamlitSidebarOnly = violation.id === "aria-allowed-attr" && violation.nodes.every((node) =>
-        node.target.length === 1 && node.target[0] === ".stSidebar" && node.html.includes("<section") && node.html.includes("aria-expanded="),
-      );
-      return !streamlitSidebarOnly;
-    });
+    const blocking = results.violations.filter((violation) => ["serious", "critical"].includes(violation.impact || ""));
     expect(blocking, JSON.stringify(blocking, null, 2)).toEqual([]);
   });
 
