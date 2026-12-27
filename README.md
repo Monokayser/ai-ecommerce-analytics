@@ -1,14 +1,27 @@
-<img src="assets/brand-mark.svg" width="72" height="72" alt="E-Commerce Analytics icon">
+<p align="center">
+  <img src=".github/assets/banner.svg" width="100%" alt="AI E-Commerce Analytics: ask a question in plain language, get a checked query, a chart and a report">
+</p>
 
-# AI-Powered E-Commerce Analytics
+<p align="center">
+  Upload sales data, explore it in dashboards, or ask a question and get an answer you can check.
+</p>
 
-[![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.61-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-258CAF.svg)](LICENSE)
-[![GitHub repository](https://img.shields.io/badge/GitHub-Public-22C55E?logo=github)](https://github.com/Monokayser/ai-ecommerce-analytics)
-[![Production CI](https://github.com/Monokayser/ai-ecommerce-analytics/actions/workflows/ci.yml/badge.svg)](https://github.com/Monokayser/ai-ecommerce-analytics/actions/workflows/ci.yml)
-[![Build v1.14.1](https://img.shields.io/badge/build-v1.14.1-70DDFF)](https://beah4wbufhqjqgzanubteb.streamlit.app/)
-[![Live application](https://img.shields.io/badge/Live%20App-Open-70DDFF?logo=streamlit&logoColor=081119)](https://beah4wbufhqjqgzanubteb.streamlit.app/)
+<p align="center">
+  <a href="https://beah4wbufhqjqgzanubteb.streamlit.app/"><b>Open the live app</b></a> ·
+  <a href="docs/architecture.md">Architecture</a> ·
+  <a href="docs/security.md">Security</a> ·
+  <a href="reports/generated/AI_Ecommerce_Analytics_Academic_Report.pdf">Report (PDF)</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11-1f2937?style=flat-square&logo=python&logoColor=white" alt="Python 3.11">
+  <img src="https://img.shields.io/badge/Streamlit-1.61-1f2937?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit 1.61">
+  <img src="https://img.shields.io/badge/DuckDB-1f2937?style=flat-square&logo=duckdb&logoColor=white" alt="DuckDB">
+  <img src="https://img.shields.io/badge/Google_Gemini-1f2937?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Plotly-1f2937?style=flat-square&logo=plotly&logoColor=white" alt="Plotly">
+  <img src="https://img.shields.io/badge/Docker-1f2937?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/License-MIT-1f2937?style=flat-square" alt="License MIT">
+</p>
 
 A production-style Streamlit capstone that turns e-commerce files into secure, filter-aware dashboards, natural-language analytics, advanced analysis, and downloadable reports. It works immediately without an API key and upgrades to real-time Gemini planning when a free Gemini API key is configured.
 
@@ -32,6 +45,20 @@ Current verification: 119 Python tests passing with 87.21% measured coverage, de
 - Parses generated SQL with sqlglot and accepts only one read-only `SELECT`/`WITH` query on the registered `dataset` table.
 - Includes six application sections and nine Plotly visualization workspaces with time-range controls, hierarchy drill-down, grouped/stacked switching, selectable relationship measures, configurable WebGL axes, a verified 3D profit terrain, fixed-range animation, anomaly detection, subset comparison, and Word/PDF/PNG/SVG export.
 - Displays pipeline stages, the validated query, timing, retry/fallback status, and verified evidence—never hidden reasoning.
+
+## How a question becomes an answer
+
+```mermaid
+flowchart LR
+    Q["Question"] --> P["Plan<br>Gemini, local model<br>or built-in planner"]
+    P --> V{"Read-only and valid?"}
+    V -->|yes| X["Run in DuckDB"]
+    V -->|no| P
+    X --> E["Explain the evidence"]
+    E --> C["Chart, table and report"]
+```
+
+A rejected plan gets one correction attempt. The [architecture notes](docs/architecture.md) show the full pipeline.
 
 ## Why Gemini 3.6 Flash
 
