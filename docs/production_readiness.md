@@ -9,7 +9,7 @@ Version `v1.14.1` completes the Midnight Analytics theme across the six-section 
 | Area | Automated evidence | Release condition |
 |---|---|---|
 | Python quality | Compile, full pytest suite, coverage XML | At least 85% coverage |
-| Dependencies | `pip check`, pip-audit | No broken or known-vulnerable pinned dependency |
+| Dependencies | `pip check`, pip-audit | No broken or known-vulnerable pinned dependency, except Pillow advisory GHSA-rr9w-vmjp-9cg9 (ImageMath, unused here, no fixed release yet) |
 | Security | Bandit, Gitleaks, AST sandbox tests | No unsuppressed finding or committed secret |
 | Exports | Word, PDF, PNG, SVG generation and signatures | All fixtures reopen or validate |
 | Accessibility | axe WCAG tags, keyboard focus, reduced motion | No unwaived serious/critical issue |

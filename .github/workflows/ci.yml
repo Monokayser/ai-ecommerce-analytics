@@ -42,7 +42,9 @@ jobs:
       - name: Validate dependencies
         run: |
           python -m pip check
-          python -m pip_audit --requirement requirements.txt
+          # GHSA-rr9w-vmjp-9cg9: Pillow ImageMath, which this app does not use.
+          # No fixed release exists yet (December 2026). Remove once Pillow ships one.
+          python -m pip_audit --requirement requirements.txt --ignore-vuln GHSA-rr9w-vmjp-9cg9
       - name: Static security analysis
         run: python -m bandit -q -r app.py config src benchmarks scripts
       - name: Repository and link checks

@@ -66,7 +66,7 @@ Streamlit session state is process-local. A multi-instance production deployment
 
 1. Run `python -m compileall -q app.py config src tests benchmarks`.
 2. Run `python -m pytest -q` and coverage/security regression checks.
-3. Validate `python -m pip check`, run `python -m pip_audit -r requirements.txt`, and scan staged files for credentials.
+3. Validate `python -m pip check`, run `python -m pip_audit -r requirements.txt --ignore-vuln GHSA-rr9w-vmjp-9cg9`, and scan staged files for credentials.
 4. Run `python -m bandit -r app.py config src benchmarks` for static Python security analysis.
 5. Confirm the Streamlit health endpoint.
 6. Exercise desktop and mobile navigation, filter reset, AI question, evidence tabs, 3D rotation, and on-demand export.
